@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="TimeBank AI CEP QA &amp; Defect Verification Suite">
+    <test name="Functional Regression Tests">
+        <classes>
+            <class name="com.timebank.qa.tests.TimeBankFunctionalTest"/>
+        </classes>
+    </test>
+    <test name="Live Defect Verification Tests">
+        <classes>
+            <class name="com.timebank.qa.tests.TimeBankDefectVerificationTest"/>
+        </classes>
+    </test>
+</suite>

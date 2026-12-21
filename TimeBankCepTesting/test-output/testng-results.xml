@@ -1,0 +1,452 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="17" passed="8" failed="9" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-20T21:59:26 IST" name="TimeBank AI CEP QA &amp; Defect Verification Suite" finished-at="2026-12-20T21:59:40 IST" duration-ms="14279">
+    <groups>
+    </groups>
+    <test started-at="2026-12-20T21:59:26 IST" name="Functional Regression Tests" finished-at="2026-12-20T21:59:33 IST" duration-ms="7156">
+      <class name="com.timebank.qa.tests.TimeBankFunctionalTest">
+        <test-method is-config="true" signature="setupBrowser()[pri:0, instance:com.timebank.qa.tests.TimeBankFunctionalTest@619713e5]" started-at="2026-12-20T21:59:26 IST" name="setupBrowser" finished-at="2026-12-20T21:59:29 IST" duration-ms="3430" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupBrowser -->
+        <test-method signature="verifyLandingPageAndMultiplierCalculator()[pri:1, instance:com.timebank.qa.tests.TimeBankFunctionalTest@619713e5]" started-at="2026-12-20T21:59:29 IST" name="verifyLandingPageAndMultiplierCalculator" description="TC-FN-01: Verify landing page loads with images and Fair Credit Multiplier Calculator" finished-at="2026-12-20T21:59:30 IST" duration-ms="656" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLandingPageAndMultiplierCalculator -->
+        <test-method signature="verifyLegalPagesLoad()[pri:2, instance:com.timebank.qa.tests.TimeBankFunctionalTest@619713e5]" started-at="2026-12-20T21:59:30 IST" name="verifyLegalPagesLoad" description="TC-FN-02: Verify Terms of Service and Privacy Policy pages load" finished-at="2026-12-20T21:59:30 IST" duration-ms="221" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLegalPagesLoad -->
+        <test-method signature="verifyInvalidLoginShowsError()[pri:3, instance:com.timebank.qa.tests.TimeBankFunctionalTest@619713e5]" started-at="2026-12-20T21:59:30 IST" name="verifyInvalidLoginShowsError" description="TC-FN-03: Verify invalid login credentials show error alert" finished-at="2026-12-20T21:59:31 IST" duration-ms="1092" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyInvalidLoginShowsError -->
+        <test-method signature="verifyPersonaDemoLoginAndDashboardLoads()[pri:4, instance:com.timebank.qa.tests.TimeBankFunctionalTest@619713e5]" started-at="2026-12-20T21:59:31 IST" name="verifyPersonaDemoLoginAndDashboardLoads" description="TC-FN-04: Verify Member A persona login accesses Dashboard" finished-at="2026-12-20T21:59:32 IST" duration-ms="293" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPersonaDemoLoginAndDashboardLoads -->
+        <test-method signature="verifyCategoryFilterOnFindHelp()[pri:5, instance:com.timebank.qa.tests.TimeBankFunctionalTest@619713e5]" started-at="2026-12-20T21:59:32 IST" name="verifyCategoryFilterOnFindHelp" description="TC-FN-05: Verify Category dropdown filter narrows listings on Find Help" finished-at="2026-12-20T21:59:32 IST" duration-ms="174" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCategoryFilterOnFindHelp -->
+        <test-method signature="verifyAdminRoleGuardBlocksMember()[pri:6, instance:com.timebank.qa.tests.TimeBankFunctionalTest@619713e5]" started-at="2026-12-20T21:59:32 IST" name="verifyAdminRoleGuardBlocksMember" description="TC-FN-06: Verify non-admin member is blocked from /admin route" finished-at="2026-12-20T21:59:32 IST" duration-ms="555" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAdminRoleGuardBlocksMember -->
+        <test-method signature="verifyAdminPersonaAccessesAdminConsole()[pri:7, instance:com.timebank.qa.tests.TimeBankFunctionalTest@619713e5]" started-at="2026-12-20T21:59:32 IST" name="verifyAdminPersonaAccessesAdminConsole" description="TC-FN-07: Verify Administrator persona accesses Admin Console tabs" finished-at="2026-12-20T21:59:32 IST" duration-ms="170" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAdminPersonaAccessesAdminConsole -->
+        <test-method signature="verifyCommunityPoolAndRedeemCatalogLoad()[pri:8, instance:com.timebank.qa.tests.TimeBankFunctionalTest@619713e5]" started-at="2026-12-20T21:59:32 IST" name="verifyCommunityPoolAndRedeemCatalogLoad" description="TC-FN-08: Verify Community Pool and Redeem Perks search function" finished-at="2026-12-20T21:59:33 IST" duration-ms="403" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCommunityPoolAndRedeemCatalogLoad -->
+        <test-method is-config="true" signature="tearDownBrowser()[pri:0, instance:com.timebank.qa.tests.TimeBankFunctionalTest@619713e5]" started-at="2026-12-20T21:59:33 IST" name="tearDownBrowser" finished-at="2026-12-20T21:59:33 IST" duration-ms="131" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownBrowser -->
+      </class> <!-- com.timebank.qa.tests.TimeBankFunctionalTest -->
+    </test> <!-- Functional Regression Tests -->
+    <test started-at="2026-12-20T21:59:33 IST" name="Live Defect Verification Tests" finished-at="2026-12-20T21:59:40 IST" duration-ms="7080">
+      <class name="com.timebank.qa.tests.TimeBankDefectVerificationTest">
+        <test-method is-config="true" signature="setupBrowser()[pri:0, instance:com.timebank.qa.tests.TimeBankDefectVerificationTest@9f116cc]" started-at="2026-12-20T21:59:33 IST" name="setupBrowser" finished-at="2026-12-20T21:59:34 IST" duration-ms="1023" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupBrowser -->
+        <test-method signature="verifyUnauthenticatedFindHelpRedirectsToLogin()[pri:1, instance:com.timebank.qa.tests.TimeBankDefectVerificationTest@9f116cc]" started-at="2026-12-20T21:59:34 IST" name="verifyUnauthenticatedFindHelpRedirectsToLogin" description="BUG-01: Unauthenticated access to /find-help should prompt login instead of bouncing to /" finished-at="2026-12-20T21:59:35 IST" duration-ms="747" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[BUG-01 reproduced: Unauthenticated /find-help silently bounced back to http://localhost:5174/ expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: BUG-01 reproduced: Unauthenticated /find-help silently bounced back to http://localhost:5174/ expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.timebank.qa.tests.TimeBankDefectVerificationTest.verifyUnauthenticatedFindHelpRedirectsToLogin(TimeBankDefectVerificationTest.java:28)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUnauthenticatedFindHelpRedirectsToLogin -->
+        <test-method signature="verifyMobileWalletSidebarCollapsesWithoutOverlap()[pri:2, instance:com.timebank.qa.tests.TimeBankDefectVerificationTest@9f116cc]" started-at="2026-12-20T21:59:35 IST" name="verifyMobileWalletSidebarCollapsesWithoutOverlap" description="BUG-02: Mobile viewport (375x812) should collapse sidebar cleanly without squeezing main content" finished-at="2026-12-20T21:59:36 IST" duration-ms="1319" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[BUG-02 reproduced: Permanent sidebar squeezes mobile main content at 375x812 expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: BUG-02 reproduced: Permanent sidebar squeezes mobile main content at 375x812 expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertFalse(Assert.java:79)
+at com.timebank.qa.tests.TimeBankDefectVerificationTest.verifyMobileWalletSidebarCollapsesWithoutOverlap(TimeBankDefectVerificationTest.java:52)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyMobileWalletSidebarCollapsesWithoutOverlap -->
+        <test-method signature="verifyHashLinksOnTermsNavigateToHomeSections()[pri:3, instance:com.timebank.qa.tests.TimeBankDefectVerificationTest@9f116cc]" started-at="2026-12-20T21:59:36 IST" name="verifyHashLinksOnTermsNavigateToHomeSections" description="BUG-03: Navbar hash links on /terms should point to /#how-it-works rather than /terms#how-it-works" finished-at="2026-12-20T21:59:36 IST" duration-ms="71" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[BUG-03 reproduced: Broken relative hash link on /terms -> http://localhost:5174/terms#how-it-works expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: BUG-03 reproduced: Broken relative hash link on /terms -> http://localhost:5174/terms#how-it-works expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertFalse(Assert.java:79)
+at com.timebank.qa.tests.TimeBankDefectVerificationTest.verifyHashLinksOnTermsNavigateToHomeSections(TimeBankDefectVerificationTest.java:67)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHashLinksOnTermsNavigateToHomeSections -->
+        <test-method signature="verifyFindHelpSearchFiltersListings()[pri:4, instance:com.timebank.qa.tests.TimeBankDefectVerificationTest@9f116cc]" started-at="2026-12-20T21:59:36 IST" name="verifyFindHelpSearchFiltersListings" description="BUG-04: Global / catalog search should actually filter Find Help listings" finished-at="2026-12-20T21:59:37 IST" duration-ms="1106" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[BUG-04 reproduced: Searching 'Laptop' did not filter listings (still shows 6 of 6) expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: BUG-04 reproduced: Searching 'Laptop' did not filter listings (still shows 6 of 6) expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.timebank.qa.tests.TimeBankDefectVerificationTest.verifyFindHelpSearchFiltersListings(TimeBankDefectVerificationTest.java:88)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFindHelpSearchFiltersListings -->
+        <test-method signature="verifyPersonaSwitchOnAuthRedirectsToDashboard()[pri:5, instance:com.timebank.qa.tests.TimeBankDefectVerificationTest@9f116cc]" started-at="2026-12-20T21:59:37 IST" name="verifyPersonaSwitchOnAuthRedirectsToDashboard" description="BUG-05: Demo persona button on /auth should redirect to /dashboard" finished-at="2026-12-20T21:59:38 IST" duration-ms="897" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[BUG-05 reproduced: Clicking demo persona on /auth leaves user stuck on http://localhost:5174/auth?mode=login expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: BUG-05 reproduced: Clicking demo persona on /auth leaves user stuck on http://localhost:5174/auth?mode=login expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.timebank.qa.tests.TimeBankDefectVerificationTest.verifyPersonaSwitchOnAuthRedirectsToDashboard(TimeBankDefectVerificationTest.java:103)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPersonaSwitchOnAuthRedirectsToDashboard -->
+        <test-method signature="verifyAuthErrorClearsWhenSwitchingLoginToRegister()[pri:6, instance:com.timebank.qa.tests.TimeBankDefectVerificationTest@9f116cc]" started-at="2026-12-20T21:59:38 IST" name="verifyAuthErrorClearsWhenSwitchingLoginToRegister" description="BUG-06: Auth login error should clear when switching to Register tab" finished-at="2026-12-20T21:59:39 IST" duration-ms="892" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[BUG-06 reproduced: Login error banner leaked into Register form expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: BUG-06 reproduced: Login error banner leaked into Register form expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertFalse(Assert.java:79)
+at com.timebank.qa.tests.TimeBankDefectVerificationTest.verifyAuthErrorClearsWhenSwitchingLoginToRegister(TimeBankDefectVerificationTest.java:124)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAuthErrorClearsWhenSwitchingLoginToRegister -->
+        <test-method signature="verifySelfListingDoesNotExposeRequestButton()[pri:7, instance:com.timebank.qa.tests.TimeBankDefectVerificationTest@9f116cc]" started-at="2026-12-20T21:59:39 IST" name="verifySelfListingDoesNotExposeRequestButton" description="BUG-07: User&#039;s own listing on /find-help should not expose an active REQUEST button" finished-at="2026-12-20T21:59:39 IST" duration-ms="303" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[BUG-07 reproduced: Active REQUEST button is exposed on Member A's own listing ('repair washing machine') expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: BUG-07 reproduced: Active REQUEST button is exposed on Member A's own listing ('repair washing machine') expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertFalse(Assert.java:79)
+at com.timebank.qa.tests.TimeBankDefectVerificationTest.verifySelfListingDoesNotExposeRequestButton(TimeBankDefectVerificationTest.java:142)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySelfListingDoesNotExposeRequestButton -->
+        <test-method signature="verifyAllMembersHaveNonNegativeCreditBalance()[pri:8, instance:com.timebank.qa.tests.TimeBankDefectVerificationTest@9f116cc]" started-at="2026-12-20T21:59:39 IST" name="verifyAllMembersHaveNonNegativeCreditBalance" description="BUG-08: Member accounts in Admin Overview should never have negative credit balances" finished-at="2026-12-20T21:59:40 IST" duration-ms="303" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[BUG-08 reproduced: Member Bob Smith has negative credit balance (-0.9 Credits) expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: BUG-08 reproduced: Member Bob Smith has negative credit balance (-0.9 Credits) expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertFalse(Assert.java:79)
+at com.timebank.qa.tests.TimeBankDefectVerificationTest.verifyAllMembersHaveNonNegativeCreditBalance(TimeBankDefectVerificationTest.java:157)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAllMembersHaveNonNegativeCreditBalance -->
+        <test-method signature="verifyAdminGovernanceHasNoDuplicateMultiplierSymbol()[pri:9, instance:com.timebank.qa.tests.TimeBankDefectVerificationTest@9f116cc]" started-at="2026-12-20T21:59:40 IST" name="verifyAdminGovernanceHasNoDuplicateMultiplierSymbol" description="BUG-09: Admin Governance table should not render duplicate multiplier symbol &#039;1.5x (ADVANCED)×&#039;" finished-at="2026-12-20T21:59:40 IST" duration-ms="294" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[BUG-09 reproduced: Duplicate multiplication symbol rendered -> '1.5x (ADVANCED)×' expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: BUG-09 reproduced: Duplicate multiplication symbol rendered -> '1.5x (ADVANCED)×' expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertFalse(Assert.java:79)
+at com.timebank.qa.tests.TimeBankDefectVerificationTest.verifyAdminGovernanceHasNoDuplicateMultiplierSymbol(TimeBankDefectVerificationTest.java:169)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAdminGovernanceHasNoDuplicateMultiplierSymbol -->
+        <test-method is-config="true" signature="tearDownBrowser()[pri:0, instance:com.timebank.qa.tests.TimeBankDefectVerificationTest@9f116cc]" started-at="2026-12-20T21:59:40 IST" name="tearDownBrowser" finished-at="2026-12-20T21:59:40 IST" duration-ms="113" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownBrowser -->
+      </class> <!-- com.timebank.qa.tests.TimeBankDefectVerificationTest -->
+    </test> <!-- Live Defect Verification Tests -->
+  </suite> <!-- TimeBank AI CEP QA & Defect Verification Suite -->
+</testng-results>
